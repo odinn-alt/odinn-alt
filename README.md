@@ -9,7 +9,7 @@ Most of what I build, I build with AI agents, and I keep the method written down
 
 ## At a glance
 
-| | |
+| Area | What |
 |---|---|
 | **Day job** | Sales and marketing coordinator at NEXgistics. I also build its CRM and pricing tools, outbound and nurture automation, content system and the server they run on, and I maintain its warehouse integrations |
 | **Own product** | CBLEsim: every released CBP exam, the 19 CFR and HTSUS it is graded against, a timed mock that behaves like the real exam. Founder and sole engineer since June 2026 |
