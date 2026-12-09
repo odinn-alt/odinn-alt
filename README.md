@@ -24,7 +24,7 @@ wiki (history, architecture, decisions and lessons, runbook, metrics) and a mont
 
 | Project | What it is | Highlights |
 |---|---|---|
-| [**homelab**](https://github.com/odinn-alt/homelab) | One quiet tower running the house: storage, media, photos, DNS, VPN, monitoring, AI | Proxmox 9, ZFS RAIDZ1 on 3 × 18 TB, 13 services in LXC, a VPN download pipeline that repairs itself, WireGuard as the only way in |
+| [**homelab**](https://github.com/odinn-alt/homelab) | One quiet tower running the house: storage, media, photos, DNS, VPN, monitoring, AI | Proxmox 9, ZFS RAIDZ1 on 3 × 18 TB, self-hosted services in LXC, monitoring with phone alerts, nightly backups |
 | [**local-ai-stack**](https://github.com/odinn-alt/local-ai-stack) | Self-hosted AI: local models, a chat app for the house, and an agent that writes code | Ollama on an RTX 5070 Ti, Open WebUI with private search, a Hermes agent whose code goes through a builder, breaker and reviewer committee before a pull request |
 | [**workspace-system**](https://github.com/odinn-alt/workspace-system) | How I organize every project so an agent can start from the files alone | A partitioned memory hub, `AGENTS.md` maps, folder contracts, and Python checks that catch maps drifting |
 | [**resin-print-pipeline**](https://github.com/odinn-alt/resin-print-pipeline) | Resin miniature printing where nothing is assumed | Settings read back from the sliced file's bytes, an island check on the layer images, an append-only log shared by two AI agents |
