@@ -1,0 +1,35 @@
+# Refreshes assets/stats.svg and the Recent work list in README.md once a day.
+# Public data only (see tools/profile_cards.py). Commits only when something changed.
+name: profile-cards
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python tools/profile_cards.py
+
+      - name: Commit if changed
+        run: |
+          if git diff --quiet; then echo "No change."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats.svg README.md
+          git commit -m "Refresh profile stats and recent work"
+          git push
