@@ -88,6 +88,7 @@ committed here. Nothing is fetched from a stats service when you open this page.
 Newest entries from the public repos' worklogs, refreshed daily.
 
 <!-- recent-work:start -->
+- **2026-12-11** · Licenses and repo sidebar · [workspace-system](https://github.com/odinn-alt/workspace-system/blob/HEAD/docs/worklog/2026-12.md), [resin-print-pipeline](https://github.com/odinn-alt/resin-print-pipeline/blob/HEAD/docs/worklog/2026-12.md), [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
 - **2026-12-10** · Automatic secret scan · [workspace-system](https://github.com/odinn-alt/workspace-system/blob/HEAD/docs/worklog/2026-12.md), [resin-print-pipeline](https://github.com/odinn-alt/resin-print-pipeline/blob/HEAD/docs/worklog/2026-12.md), [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
 - **2026-12-10** · History reset · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
 - **2026-12-09** · Public repo cut back to the approach · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
