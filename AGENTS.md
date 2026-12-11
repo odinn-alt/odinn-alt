@@ -5,6 +5,7 @@ The README here is shown on the GitHub profile page. **Everything here is public
 | Path | What |
 |---|---|
 | `README.md` | The profile: intro, at a glance, public and private projects, tools, how I work |
+| `.github/workflows/gitleaks.yml` | Secret scan of the full history on every push and pull request; false positives go in `.gitleaksignore` |
 | `assets/banner.svg` | Banner, hand-written SVG, no external fonts or images |
 
 ## Rules
