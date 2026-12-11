@@ -124,8 +124,6 @@ Newest entries from the public repos' worklogs, refreshed daily.
   script, a print is logged before it starts.
 - **Public copies are generated.** Showcase repos are exported from the private ones by a script
   that refuses to write if an address, key or email survives, and gitleaks scans every push.
-- **AI does a lot of the typing.** Commits written with Claude carry a co-author trailer, so
-  it is visible which work was mine alone and which was not.
 
 ## <img src="assets/bar.svg" height="22" alt=""> Support
 
