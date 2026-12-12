@@ -89,13 +89,13 @@ Newest entries from the public repos' worklogs, refreshed daily.
 
 <!-- recent-work:start -->
 - **2026-12-11** · Licenses and repo sidebar · [workspace-system](https://github.com/odinn-alt/workspace-system/blob/HEAD/docs/worklog/2026-12.md), [resin-print-pipeline](https://github.com/odinn-alt/resin-print-pipeline/blob/HEAD/docs/worklog/2026-12.md), [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-10** · Automatic secret scan · [workspace-system](https://github.com/odinn-alt/workspace-system/blob/HEAD/docs/worklog/2026-12.md), [resin-print-pipeline](https://github.com/odinn-alt/resin-print-pipeline/blob/HEAD/docs/worklog/2026-12.md), [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-10** · History reset · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-09** · Public repo cut back to the approach · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-09** · Parts list · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-08** · Repo created and published · [workspace-system](https://github.com/odinn-alt/workspace-system/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-08** · Public repo created · [resin-print-pipeline](https://github.com/odinn-alt/resin-print-pipeline/blob/HEAD/docs/worklog/2026-12.md)
-- **2026-12-08** · Public showcase repo created · [local-ai-stack](https://github.com/odinn-alt/local-ai-stack/blob/HEAD/docs/worklog/2026-12.md), [homelab](https://github.com/odinn-alt/homelab/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · No &quot;continue&quot; bubble on Play; notes keep only your own understanding · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · Ready for a public GitHub repo · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · Audiobook mode, ten dystopian classics · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · We added; short numbered chapters kept · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · Remove a book from the app · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · Add a book from the app · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
+- **2026-12-11** · Start at logon · [scribe](https://github.com/odinn-alt/scribe/blob/HEAD/docs/worklog/2026-12.md)
 <!-- recent-work:end -->
 
 ## <img src="assets/bar.svg" height="22" alt=""> Tools I use
